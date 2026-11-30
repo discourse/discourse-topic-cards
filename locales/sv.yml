@@ -5,5 +5,21 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "En Discourse-komponent som visar ämneslistan som kort med miniatyrbilder där sådana finns."
+    settings:
+      show_likes: "Visa gilla-markeringar på ämneskortet"
+      show_views: "Visa visningar på ämneskortet"
+      show_reply_count: "Visa antal svar på ämneskortet"
+      show_activity: "Visa aktivitet på ämneskortet"
+      show_publish_date: "Visa publiceringsdatum på ämneskortet"
+      set_card_max_height: "Ange maximal höjd för ämneskorten. Om värdet inte anges anpassas kortens höjd efter hur bilden renderas."
+      card_max_height: "Ämneskortens maximala höjd. Används bara om set_card_max_height är aktiverat. Standardvärde: 275px."
+      show_on_categories: "Visa ämneskort på dessa kategorisidor. Visa ämneskort överallt om listan är tom."
+      show_for_suggested_topics: "Visa ämneskort för föreslagna ämnen"
+  published: "Publicerad"
   like_toggle:
     like: "Gilla"
+    like_disabled: "Du kan inte gilla det här inlägget."
+    cannot_like_topic: "Tyvärr, du kan inte ta bort den gilla-markeringen."
+    cannot_remove_like: "Tyvärr, du kan inte gilla det här ämnet."
